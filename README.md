@@ -122,7 +122,7 @@ The original theme uses Trebuchet MS, which ships with macOS and Windows but has
 
 | Token | Hex | Source |
 |---|---|---|
-| `--fl-red` | `#B01C2E` | brand red (dk2) |
+| `--fl-red` | `#A6192E` | brand red (dk2) |
 | `--fl-grey` | `#E3E6E5` | lt2 |
 | `--fl-teal` | `#00C0B5` | accent 1 |
 | `--fl-cyan` | `#0CC6DE` | accent 2 |
