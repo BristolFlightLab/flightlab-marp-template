@@ -4,6 +4,10 @@ All notable changes to this theme are listed here. Versions follow [semantic ver
 
 ## [Unreleased]
 
+### Changed
+
+- The brand red is now University Red, `#A6192E` (RGB 166/25/46, Pantone 187), replacing `#B01C2E`; `--fl-red` and the inlined artwork follow it. Artwork synced from flightlab-brand `v1.1.0`.
+
 ## [1.0.0] - 2026-09-19
 
 First release.
